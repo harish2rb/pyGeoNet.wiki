@@ -4,7 +4,8 @@ This page will document the test cases how to use GRASS GIS and pygeonet togethe
 
 There are three main files to be used to run pygeonet
 
-import pygeonet_defaults as defaults
-import pygeonet_prepare as Parameters
+`import pygeonet_defaults as defaults`
 
-pygeonet_processing is the main file that calls the defaults and Parameters.
+`import pygeonet_prepare as Parameters`
+
+`pygeonet_processing` is the main file that calls the defaults and Parameters.
