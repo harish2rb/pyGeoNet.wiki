@@ -32,4 +32,14 @@ Not sure if we will need all of them, but you can try all the combinations below
 `PYTHONLIB C:\GRASSGIS7SVN\Python27`
 `PYTHONPATH C:\GRASSGIS7SVN\etc\python`
 
+The .grass7 file should be as below:
+
+`GISDBASE: C:\Users\Harish\Documents\grassdata`
+
+`LOCATION_NAME: geonet`
+
+`MAPSET: geonetuser`
+
+`GRASS_DB_ENCODING: ascii`
+
 Upon setting up the environment, start `pygeonet_processing.py`
