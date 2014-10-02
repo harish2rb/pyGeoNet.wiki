@@ -16,3 +16,15 @@ There are three main files to be used to run pygeonet
 Download GRASS GIS:
 This version of the pygeonet is tested on WinGRASS-7.0.0svn-r61281-1030-Setup (64 bit)
 Upon installation of the GRASS GIS we need to set up some environment variables to call GRASS GIS modules outside GRASS environment.
+
+Not sure if we will need all of them, but you can try all the combinations below.
+GISBASE C:\GRASSGIS7SVN
+GISRC  C:\Users\Harish\Documents\.grass7
+GRASS_SH C:\GRASSGIS7SVN\mysys\bin\sh.exe
+LD_LIBRARY_PATH C:\GRASSGIS7SVN\lib
+PYTHON_INCLUDE C:\Python27\include
+PYTHON_LIB C:\Python27\libs\Python27.lib
+PYTHONLIB C:\GRASSGIS7SVN\Python27
+PYTHONPATH C:\GRASSGIS7SVN\etc\python
+
+Upon setting up the environment, start `pygeonet_processing.py`
