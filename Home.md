@@ -43,3 +43,4 @@ The .grass7 file should be as below:
 `GRASS_DB_ENCODING: ascii`
 
 Upon setting up the environment, start `pygeonet_processing.py`
+Use execfile('pygeonet_processing.py') ---if running from python64bit windows command line
