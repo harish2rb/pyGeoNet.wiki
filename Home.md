@@ -46,6 +46,10 @@ The .grass7 file should be as below:
 Like many open-source programs, pyGeoNet depends on the work of many others in the form of libraries and uses those libraries to achieve the goal. Please install the below libraries before running the `pygeonet_processing.py file`
 
 ##Essential packages
+I would recommend for windows user to download the below libraries from
+[http://www.lfd.uci.edu/~gohlke/pythonlibs/](http://www.lfd.uci.edu/~gohlke/pythonlibs/) 
+For scikit-skfmm I would recommend download the [scikit-fmm](https://pypi.python.org/pypi/scikit-fmm) and compile the library on your local machine.
+
 Some of the required libraries for this software to work:
 'argparse==1.2.1', 
 'backports.ssl-match-hostname==3.4.0.2', 
